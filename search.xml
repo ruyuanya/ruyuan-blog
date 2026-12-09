@@ -1156,8 +1156,8 @@
 <p><a href="https://gitee.com/Ctrlcvs/xiaoyao-cvs-plugin">逍遥插件（xiaoyao-cvs-plugin）</a> 提供了米家扫码登录支持以方便 <code>查询体力/深渊</code></p>
 ]]></content>
     <tags>
-      <tag>机器人</tag>
       <tag>开源</tag>
+      <tag>机器人</tag>
     </tags>
   </entry>
   <entry>
@@ -1271,8 +1271,8 @@
 ]]></content>
     <tags>
       <tag>开源</tag>
-      <tag>AI</tag>
       <tag>APP</tag>
+      <tag>AI</tag>
     </tags>
   </entry>
   <entry>
@@ -1448,8 +1448,8 @@
 <p>发<code>#安装插件</code>能提示可安装列表</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line">可安装插件列表：</span><br><span class="line">Atlas</span><br><span class="line">genshin</span><br><span class="line">DF-Plugin</span><br><span class="line">ws-plugin</span><br><span class="line">TRSS-Plugin</span><br><span class="line">miao-plugin</span><br><span class="line">Philia-Plugin</span><br><span class="line">Guoba-Plugin</span><br><span class="line">flower-plugin</span><br><span class="line">xianyu-plugin</span><br><span class="line">earth-k-plugin</span><br><span class="line">useless-plugin</span><br><span class="line">StarRail-plugin</span><br><span class="line">xiaoyao-cvs-plugin</span><br><span class="line">trss-xianxin-plugin</span><br><span class="line">Telegram-Plugin</span><br><span class="line">Discord-Plugin</span><br><span class="line">WeChat-Plugin</span><br><span class="line">QQBot-Plugin</span><br><span class="line">Route-Plugin</span><br><span class="line">ICQQ-Plugin</span><br><span class="line">KOOK-Plugin</span><br></pre></td></tr></table></figure>]]></content>
     <tags>
-      <tag>机器人</tag>
       <tag>开源</tag>
+      <tag>机器人</tag>
     </tags>
   </entry>
 </search>
