@@ -4,7 +4,7 @@
     <title>本站的优化日记</title>
     <url>/posts/7d20f77b.html</url>
     <cover>https://blogpic.070213.xyz/firefly.jpg</cover>
-    <date>Sun Nov 15 2026 13:55:19 GMT+0800</date>
+    <date>Sun Nov 15 2026 13:55:19 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>首先是兴趣使然，命运的齿轮从大概是<code>2024年9月左右</code>开始，偶然逛到几个好看的博客，于是萌生了搭博客的想法。</p>
 <p>最开始选择的博客框架是<a href="https://vuepress.vuejs.org/zh/">VuePress</a>，这个是当时逛到觉得第一个还不错的博客框架，他的那种框架是基于Vue的，选择主题是<a href="https://theme-hope.vuejs.press/zh/">vue-hope</a>而且示例网站偏向那种文档教程，当时也有群u搭建过这个，非常喜欢，就搭建了一个试试。</p>
 <p>最开始搭建效果还不错大体功能也实现了，后面在逛别人博客时发现别人有很多很炫酷的功能，vuepress的文件配置很复杂，动不动就报错，奈何当时我的水平太差，魔改需要很好的基础，我无法实现，所以就放弃了，开始寻找第二个博客框架。</p>
@@ -46,7 +46,7 @@
     <title>每日60s</title>
     <url>/posts/60s.html</url>
     <cover>https://cos.blogs.ink/wp-content/uploads/2024/11/f70df1b751568f65c7c214e0bcaaec7d.jpg</cover>
-    <date>Thu Oct 30 2025 11:00:00 GMT+0800</date>
+    <date>Thu Oct 30 2025 11:00:00 GMT+0000</date>
     <content type="html"><![CDATA[
   <div class="daily-news-container">
     <style>
@@ -644,7 +644,7 @@
     <title>无服务器快速建站</title>
     <url>/posts/381f109e.html</url>
     <cover>https://img02.anheyu.com/adminuploads/1/2023/08/26/64e9c43533f46.webp</cover>
-    <date>Sat Aug 30 2025 22:00:00 GMT+0800</date>
+    <date>Sat Aug 30 2025 22:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<p>此教程快速教你建设属于自己的网站，适用于无服务器但有域名的情况（有服务器就滚去用<del>自己服务器去，可使用国内CDN</del>）</p>
 <p>这里需要自备域名</p>
 <h1 id="先讲讲什么是CDN？"><a href="#先讲讲什么是CDN？" class="headerlink" title="先讲讲什么是CDN？"></a>先讲讲什么是CDN？</h1><p><code>CDN</code>我们会经常在技术圈听到，比如<code>CDN加速</code>、<code>CDN节点</code>。或许你会很熟悉呢</p>
@@ -683,7 +683,7 @@
     <title>教你安装Debian系统</title>
     <url>/posts/9fcaa0b4.html</url>
     <cover>https://www.shierd.com/wp-content/uploads/2019/10/debian-900x450-1.jpg</cover>
-    <date>Wed Apr 16 2025 08:52:34 GMT+0800</date>
+    <date>Wed Apr 16 2025 08:52:34 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>Debian不多说了吧，一个<code>Linux</code>操作系统的发行版，是一群致力于创建一个自由操作系统的合作组织，所创建的系统命名为<code>Debian</code>，其稳定性比其他操作系统要好</p>
 <p>本教程集各大站点总结出来的教程（不限于各种开源社区&#x2F;个人博客等），我自己又手动装了一遍，避开所有坑，我也拿来当教程备份（</p>
 <p>此Debian版本为<code>12.10.0</code>，12x版本的Debian均为这个安装ui</p>
@@ -762,7 +762,7 @@
     <title>常用镜像站合集</title>
     <url>/posts/990bd377.html</url>
     <cover>https://user-images.githubusercontent.com/29712634/81721690-e2fb5d80-9445-11ea-8602-4b2294c964f3.png</cover>
-    <date>Mon Jan 13 2025 22:00:00 GMT+0800</date>
+    <date>Mon Jan 13 2025 22:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="常用镜像站合集"><a href="#常用镜像站合集" class="headerlink" title="常用镜像站合集"></a>常用镜像站合集</h1><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>因受到国内防火墙的影响，我们访问国外的镜像站容易下载慢且会被墙，所以就有大佬们搬运国外资源到国内设置镜像站供大家使用</p>
 <h3 id="Python-Pip包管理工具"><a href="#Python-Pip包管理工具" class="headerlink" title="Python-Pip包管理工具"></a>Python-Pip包管理工具</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 清华源（比较好用，推荐）</span></span><br><span class="line">pip config <span class="built_in">set</span> global.index-url https://pypi.tuna.tsinghua.edu.cn/simple</span><br><span class="line"><span class="comment"># 阿里源</span></span><br><span class="line">pip config <span class="built_in">set</span> global.index-url https://mirrors.aliyun.com/pypi/simple/</span><br><span class="line"><span class="comment"># 腾讯源</span></span><br><span class="line">pip config <span class="built_in">set</span> global.index-url http://mirrors.cloud.tencent.com/pypi/simple</span><br><span class="line"><span class="comment"># 换回默认源</span></span><br><span class="line">pip config <span class="built_in">unset</span> global.index-url</span><br></pre></td></tr></table></figure>
 
@@ -784,7 +784,7 @@
     <title>用cloudflare申请ssl证书</title>
     <url>/posts/65a85a6e.html</url>
     <cover>https://www.trustauth.cn/wp-content/uploads/2017/03/ssl-certificates-why-you-need-one-1280x720.png</cover>
-    <date>Sun Dec 22 2024 23:00:00 GMT+0800</date>
+    <date>Sun Dec 22 2024 23:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>SSL证书通过在客户端浏览器和web浏览器之间建立一条SSL安全通道（Secure socket layer(SSL)，对传送的数据进行加密和隐藏；确保数据在传送中不被改变，保证数据的完整性，现已成为该领域中全球化的标准.</p>
 <p>利用<code>cloudflare</code>来申请免费ssl证书，搭配<code>1panel</code>可以做到自动删除证书续期.</p>
 <h1 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h1><p>具备<code>1panel</code>Linux面板即可，没有就去安装！「<a href="https://1panel.cn/">1panel官方文档地址</a>」</p>
@@ -828,7 +828,7 @@
     <title>本地Memes的搭建</title>
     <url>/posts/35356faa.html</url>
     <cover>https://blogpic.070213.xyz/nxd2.jpg</cover>
-    <date>Wed Dec 11 2024 15:00:00 GMT+0800</date>
+    <date>Wed Dec 11 2024 15:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="本地Memes的搭建"><a href="#本地Memes的搭建" class="headerlink" title="本地Memes的搭建"></a>本地Memes的搭建</h1><p>一个制作表情包的接口搭建，可以为<code>云崽</code>&#x2F;<code>NoneBot2</code>等机器人实现表情包制作服务</p>
 <p>如果你觉得别人的服务不好用（比如访问慢，返回接口慢，或者是时不时寄），推荐你本地部署，调用自己的接口</p>
 <p>我也准备了Meme表情包服务接口，放心调用（不要d窝QAQ）</p>
@@ -905,7 +905,7 @@
     <title>MC（fabric）端开服教程</title>
     <url>/posts/4283b210.html</url>
     <cover>/images/MC/logo.jpg</cover>
-    <date>Thu Nov 28 2024 23:00:00 GMT+0800</date>
+    <date>Thu Nov 28 2024 23:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="MC开服教程"><a href="#MC开服教程" class="headerlink" title="MC开服教程"></a>MC开服教程</h1><p>图片若看不清晰请点击放大查看.</p>
 <h2 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h2><p>准备一台<code>Linux</code>服务器&#x2F;家里云都行，系统版本任意，这里展示的是<code>Debian12</code>系统，我的世界版本是1.20.1</p>
 <p><strong>配置要求：</strong></p>
@@ -998,7 +998,7 @@
     <title>frp搭建</title>
     <url>/posts/e6db8bbb.html</url>
     <cover>https://blogpic.070213.xyz/nxd.png</cover>
-    <date>Fri Nov 08 2024 11:00:00 GMT+0800</date>
+    <date>Fri Nov 08 2024 11:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="frp部署教程"><a href="#frp部署教程" class="headerlink" title="frp部署教程"></a>frp部署教程</h1><h2 id="什么是frp（内网穿透）？"><a href="#什么是frp（内网穿透）？" class="headerlink" title="什么是frp（内网穿透）？"></a>什么是frp（内网穿透）？</h2><p>FRP（Fast Reverse Proxy）是一个<code>高性能</code>的<code>反向代理</code>应用，它主要用于<code>内网穿透</code>，允许您在不暴露您的内网服务的情况下将内网服务映射到公网上，从而能够被外部访问。常用于物联网设备、内网服务器或任何您希望从外部网络访问的服务。</p>
 <p>图解是这样：<br><img src="/images/frp/frp%E5%9B%BE%E8%A7%A3.png" alt="frp图解"></p>
 <h2 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h2><p>1.准备一台<code>公网服务器</code>（阿里云、腾讯云等等），没有？白嫖！<del><a href="https://freefrp.net/">白嫖FRP</a></del>这个已经炸了，请换另一个<a href="https://freefrp.com/">白嫖节点</a>（这里的frp版本都是0.56+，且你只需要配置<code>frpc</code>客户端）</p>
@@ -1043,7 +1043,7 @@
     <title>Miao-Yunzai搭建</title>
     <url>/posts/1c2e5117.html</url>
     <cover>https://blogpic.070213.xyz/bgImage.jpg</cover>
-    <date>Thu Nov 07 2024 21:00:00 GMT+0800</date>
+    <date>Thu Nov 07 2024 21:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<div class="note warning modern"><p>注意！本页面搭建仅供参考我的个人搭建方法，你可以分享给身边的朋友，但请勿发布在各大流量平台以及评论留言！😜</p>
 </div>
 
@@ -1164,7 +1164,7 @@
     <title>本地部署deepseek-R1对话模型</title>
     <url>/posts/5fa86ecc.html</url>
     <cover>https://ts1.cn.mm.bing.net/th/id/R-C.ee7b608921457012d1bc277b2449eab4?rik=%2fXZ687eb7iclFg&amp;riu=http%3a%2f%2fwww.aixuanfeng.com%2fwp-content%2fuploads%2f2024%2f05%2f6385068826972940473620682.png&amp;ehk=qpPDsyVRgNNVl3gCh0o6K2Y7FL%2btHX1RzBCDyPGUmYs%3d&amp;risl=&amp;pid=ImgRaw&amp;r=0</cover>
-    <date>Thu Nov 07 2024 21:00:00 GMT+0800</date>
+    <date>Thu Nov 07 2024 21:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>这是最近爆火的开源AI对话大模型———— <code>DeepSeek</code>，全称杭州深度求索人工智能基础技术研究有限公司。<code>DeepSeek</code> 是一家创新型科技公司，成立于2023年7月17日，使用数据蒸馏技术，得到更为精炼、有用的数据。由知名私募巨头幻方量化孕育而生，专注于开发先进的大语言模型（LLM）和相关技术。</p>
 <p>2025年1月20日，DeepSeek正式发布 DeepSeek-R1 模型，并同步开源模型权重。DeepSeek-R1在后训练阶段大规模使用了强化学习技术，在仅有极少标注数据的情况下，极大提升了模型推理能力。<code>DeepSeek-V3</code> 和 <code>DeepSeek-R1</code> 两款大模型，成本价格低廉，性能与 <code>OpenAI</code> 相当，让硅谷震惊，甚至引发了Meta内部的恐慌，工程师们开始连夜尝试复制DeepSeek的成果</p>
 <h1 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h1><p>任意一台操作系统的电脑 <code>MacOS/Linux/Windows</code>，运行内存尽可能的多即可，推荐带<code>独立显卡</code>的电脑</p>
@@ -1254,7 +1254,7 @@
     <title>GPTBox的使用</title>
     <url>/posts/4fab8ce1.html</url>
     <cover>/images/gptbox/openai.png</cover>
-    <date>Mon Nov 04 2024 21:00:00 GMT+0800</date>
+    <date>Mon Nov 04 2024 21:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="GPT-Box的使用"><a href="#GPT-Box的使用" class="headerlink" title="GPT Box的使用"></a>GPT Box的使用</h1><span id="more"></span>
 
 <h2 id="简单讲讲openai是什么"><a href="#简单讲讲openai是什么" class="headerlink" title="简单讲讲openai是什么"></a>简单讲讲openai是什么</h2><p>OpenAI，是一家开放人工智能研究和部署公司，其使命是确保通用人工智能造福全人类。创立于2015年12月，总部位于美国旧金山。现由营利性公司OpenAI LP及非营利性母公司OpenAI Inc组成。</p>
@@ -1279,7 +1279,7 @@
     <title>Hadoop的搭建</title>
     <url>/posts/d362d592.html</url>
     <cover>/images/hadoop/Hadoop.png</cover>
-    <date>Mon Nov 04 2024 11:00:00 GMT+0800</date>
+    <date>Mon Nov 04 2024 11:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="Hadoop的部署"><a href="#Hadoop的部署" class="headerlink" title="Hadoop的部署"></a>Hadoop的部署</h1><h2 id="Hadoop简介"><a href="#Hadoop简介" class="headerlink" title="Hadoop简介"></a>Hadoop简介</h2><p><code>Hadoop</code> 是一个开源软件框架，用于在分布式计算环境中存储和处理大量数据。它由Apache软件基金会开发，旨在处理大数据，并基于<code>MapReduce</code>编程模型，允许对大型数据集进行并行处理。</p>
 <p><strong>Hadoop主要组件如下</strong></p>
 <p>1.<code>HDFS</code>（Hadoop分布式文件系统）：这是Hadoop的存储组件，允许在多台机器上存储大量数据。它设计用于与廉价硬件一起工作，从而具有成本效益。</p>
@@ -1374,7 +1374,7 @@
     <title>TRSS-Yunzai的搭建</title>
     <url>/posts/66b7994c.html</url>
     <cover>https://blogpic.070213.xyz/yuanshen1.jpg</cover>
-    <date>Sun Nov 03 2024 00:00:00 GMT+0800</date>
+    <date>Sun Nov 03 2024 00:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<div class="note warning modern"><p>注意！本页面搭建仅供参考，你可以分享给身边的朋友，但请勿发布在各大流量平台以及评论留言！😜</p>
 </div>
 
