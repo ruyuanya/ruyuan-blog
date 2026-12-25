@@ -3,7 +3,7 @@
   <entry>
     <title>本站的优化日记</title>
     <url>/posts/7d20f77b.html</url>
-    <cover>https://blogpic.070213.xyz/firefly.webp</cover>
+    <cover>https://blogpic.070213.xyz/cover/firefly-cover.webp</cover>
     <date>Sun Nov 15 2026 13:55:19 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>首先是兴趣使然，命运的齿轮从大概是<code>2024年9月左右</code>开始，偶然逛到几个好看的博客，于是萌生了搭博客的想法。</p>
 <p>最开始选择的博客框架是<a href="https://vuepress.vuejs.org/zh/">VuePress</a>，这个是当时逛到觉得第一个还不错的博客框架，他的那种框架是基于Vue的，选择主题是<a href="https://theme-hope.vuejs.press/zh/">vue-hope</a>而且示例网站偏向那种文档教程，当时也有群u搭建过这个，非常喜欢，就搭建了一个试试。</p>
@@ -827,7 +827,7 @@
   <entry>
     <title>本地Memes的搭建</title>
     <url>/posts/35356faa.html</url>
-    <cover>https://blogpic.070213.xyz/nxd2.webp</cover>
+    <cover>https://blogpic.070213.xyz/cover/nxd2-cover.webp</cover>
     <date>Wed Dec 11 2024 15:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="本地Memes的搭建"><a href="#本地Memes的搭建" class="headerlink" title="本地Memes的搭建"></a>本地Memes的搭建</h1><p>一个制作表情包的接口搭建，可以为<code>云崽</code>&#x2F;<code>NoneBot2</code>等机器人实现表情包制作服务</p>
 <p>如果你觉得别人的服务不好用（比如访问慢，返回接口慢，或者是时不时寄），推荐你本地部署，调用自己的接口</p>
@@ -997,7 +997,7 @@
   <entry>
     <title>frp搭建</title>
     <url>/posts/e6db8bbb.html</url>
-    <cover>https://blogpic.070213.xyz/nxd.webp</cover>
+    <cover>https://blogpic.070213.xyz/cover/nxd-cover.webp</cover>
     <date>Fri Nov 08 2024 11:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<h1 id="frp部署教程"><a href="#frp部署教程" class="headerlink" title="frp部署教程"></a>frp部署教程</h1><h2 id="什么是frp（内网穿透）？"><a href="#什么是frp（内网穿透）？" class="headerlink" title="什么是frp（内网穿透）？"></a>什么是frp（内网穿透）？</h2><p>FRP（Fast Reverse Proxy）是一个<code>高性能</code>的<code>反向代理</code>应用，它主要用于<code>内网穿透</code>，允许您在不暴露您的内网服务的情况下将内网服务映射到公网上，从而能够被外部访问。常用于物联网设备、内网服务器或任何您希望从外部网络访问的服务。</p>
 <p>图解是这样：<br><img src="/images/frp/frp%E5%9B%BE%E8%A7%A3.webp" alt="frp图解"></p>
@@ -1042,7 +1042,7 @@
   <entry>
     <title>Miao-Yunzai搭建</title>
     <url>/posts/1c2e5117.html</url>
-    <cover>https://blogpic.070213.xyz/bgImage.jpg</cover>
+    <cover>https://blogpic.070213.xyz/cover/bgImage-cover.webp</cover>
     <date>Thu Nov 07 2024 21:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<div class="note warning modern"><p>注意！本页面搭建仅供参考我的个人搭建方法，你可以分享给身边的朋友，但请勿发布在各大流量平台以及评论留言！😜</p>
 </div>
@@ -1373,7 +1373,7 @@
   <entry>
     <title>TRSS-Yunzai的搭建</title>
     <url>/posts/66b7994c.html</url>
-    <cover>https://blogpic.070213.xyz/yuanshen1.webp</cover>
+    <cover>https://blogpic.070213.xyz/cover/yuanshen1-cover.webp</cover>
     <date>Sun Nov 03 2024 00:00:00 GMT+0000</date>
     <content type="html"><![CDATA[<div class="note warning modern"><p>注意！本页面搭建仅供参考，你可以分享给身边的朋友，但请勿发布在各大流量平台以及评论留言！😜</p>
 </div>

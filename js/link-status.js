@@ -1,1 +1,1 @@
-window.RZ_LINK_STATUS={"https://hexo.io/zh-cn/":!0,"https://www.fomal.cc/":!0,"https://blog.anheyu.com/":!0,"https://cat.ruyuan.icu/":!0,"https://audienceyc.icu/":!1};
+window.RZ_LINK_STATUS={"https://hexo.io/zh-cn/":!0,"https://www.fomal.cc/":!0,"https://cat.ruyuan.icu/":!0,"https://blog.anheyu.com/":!0,"https://audienceyc.icu/":!1};
