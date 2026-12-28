@@ -22,6 +22,7 @@
 </ol>
 <h1 id="解决"><a href="#解决" class="headerlink" title="解决"></a>解决</h1><p>于是开始了优化，从加载慢开始已经持续了大概半年了，真正的优化开始于2026年10月1日。我从国庆放假下班回到家开始了优化工作。</p>
 <p>我认为现在的智能体工作流真正的开始在2026年（也不知道大概几月几号），今年的智能体agent已经非常成熟，只需要冲点token就可以让ai干活了，我选择的是<a href="https://www.workbuddy.cn/">workbuddy</a> + <a href="https://www.deepseek.com/">deepseek-v4.1-flash</a> 来进行整个网站的功能添加和优化。</p>
+<p>后来又用了<code>gpt-6.3-astra</code>模型去深度优化和重构一些博客的底层代码，hexo的底层代码依旧有点落后了（），迭代了很多那些慢加载的石山，又添加了一些可有可无的小功能，<del>拿gpt-6.3-astra是不是有点大炮打蚊子了</del></p>
 <h2 id="优化内容1-重写网站加载逻辑"><a href="#优化内容1-重写网站加载逻辑" class="headerlink" title="优化内容1-重写网站加载逻辑"></a>优化内容1-重写网站加载逻辑</h2><p>参考了其他人写的<code>gulp.js</code>来压缩代码提升加载速度，发现代码压缩了，字体没压缩，我就喂给了AI，AI给出的问题如下：</p>
 <ol>
 <li><code>fonts/LXGWZhenKaiGB-Regular.ttf</code> 有 4.61 MB，页面完全不引用（font.css 只引 woff2）</li>
