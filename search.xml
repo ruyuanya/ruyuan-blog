@@ -889,7 +889,7 @@
 <p>若你是使用的本地安装，则需要安装字体（docker则不需要，因为容器里面自带）</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install ttf-wqy-zenhei -y</span><br><span class="line"><span class="comment"># 刷新字体缓存</span></span><br><span class="line"><span class="built_in">sudo</span> fc-cache -fv</span><br></pre></td></tr></table></figure>
 
-<h2 id="添加额外表情（docker可选）"><a href="#添加额外表情（docker可选）" class="headerlink" title="添加额外表情（docker可选）"></a>添加额外表情（docker可选）</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> --depth 1 https://github.com/MeetWq/meme-generator-contrib</span><br><span class="line"><span class="comment"># 网络不好就加代理</span></span><br><span class="line">git <span class="built_in">clone</span> --depth 1 https://ghp.ci/https://github.com/MeetWq/meme-generator-contrib</span><br></pre></td></tr></table></figure>
+<h2 id="添加额外表情（docker可选）"><a href="#添加额外表情（docker可选）" class="headerlink" title="添加额外表情（docker可选）"></a>添加额外表情（docker可选）</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> --depth 1 https://github.com/MeetWq/meme-generator-contrib</span><br></pre></td></tr></table></figure>
 
 <p>克隆出来的目录下有一个<code>memes</code>的文件夹，将里面的文件夹放在<code>你配置的额外表情包路径</code>（全要或者都不要看你自己），比如我的是<code>/root/meme-generator</code></p>
 <p>内容如下：</p>
@@ -1136,11 +1136,7 @@
 <p>箭头下一行有一个<code>“是否需要拼接端口号”</code>记得要改<code>false</code>为<code>true</code></p>
 <p><img src="/images/Miao-Yunzai/%E9%94%85%E5%B7%B4%E9%97%AE%E9%A2%98.png" alt="锅巴问题"></p>
 <h3 id="6-图床链接无法访问问题，如「-添加表情」无法添加"><a href="#6-图床链接无法访问问题，如「-添加表情」无法添加" class="headerlink" title="6.图床链接无法访问问题，如「#添加表情」无法添加"></a>6.图床链接无法访问问题，如「#添加表情」无法添加</h3><p>新NT图床链接问题，加上ICQQ<code>已不再更新</code>，需要去改新图链，<code>记得重启！</code></p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 别的群友提供</span></span><br><span class="line">curl -# https://img.kookapp.cn/attachments/2024-09/11/66e0f2f7c93f4 -o node_modules/icqq/lib/message/parser.js</span><br><span class="line"><span class="comment"># 备用链接</span></span><br><span class="line">curl -# https://h.winterqkl.cn/ICQQ/parser.js -o node_modules/icqq/lib/message/parser.js</span><br></pre></td></tr></table></figure>
-
-<h3 id="7-我需要更改登入版本-签名，无法打开验证码，怎么改？"><a href="#7-我需要更改登入版本-签名，无法打开验证码，怎么改？" class="headerlink" title="7.我需要更改登入版本&#x2F;签名，无法打开验证码，怎么改？"></a>7.我需要更改登入版本&#x2F;签名，无法打开验证码，怎么改？</h3><p>在崽的根目录有一个<code>config/config/bot.yaml</code>，打开来，翻到最下面：</p>
-<p>注意yaml文件的格式冒号后面接<code>一个</code>空格</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sign_api_addr: 改成你需要的签名</span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 别的群友提供</span></span><br><span class="line">curl -# https://img.kookapp.cn/attachments/2024-09/11/66e0f2f7c93f4 -o node_modules/icqq/lib/message/parser.js</span><br><span class="line"></span><br><span class="line"><span class="comment">### 7.我需要更改登入版本/签名，无法打开验证码，怎么改？</span></span><br><span class="line"></span><br><span class="line">在崽的根目录有一个`config/config/bot.yaml`，打开来，翻到最下面：</span><br><span class="line"></span><br><span class="line">注意yaml文件的格式冒号后面接`一个`空格</span><br><span class="line"></span><br><span class="line">```bash</span><br><span class="line">sign_api_addr: 改成你需要的签名</span><br></pre></td></tr></table></figure>
 
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">ver: 改成你需要的版本</span><br><span class="line"><span class="comment"># 比如</span></span><br><span class="line">ver: 9.1.25</span><br></pre></td></tr></table></figure>
 
@@ -1259,12 +1255,10 @@
 
 <h2 id="简单讲讲openai是什么"><a href="#简单讲讲openai是什么" class="headerlink" title="简单讲讲openai是什么"></a>简单讲讲openai是什么</h2><p>OpenAI，是一家开放人工智能研究和部署公司，其使命是确保通用人工智能造福全人类。创立于2015年12月，总部位于美国旧金山。现由营利性公司OpenAI LP及非营利性母公司OpenAI Inc组成。</p>
 <h3 id="下载GPT-Box"><a href="#下载GPT-Box" class="headerlink" title="下载GPT Box"></a>下载GPT Box</h3><p>下载<a href="https://github.com/lollipopkit/flutter_gpt_box/tree/main">安卓端</a>我们可以在手机上轻松使用OpenAI</p>
-<p>GPT Box安装包下载：<br><a href="https://github.com/lollipopkit/flutter_gpt_box/releases">Github发行版</a> | <a href="https://pan.ruyuan.icu/">去我的资源分享站下载</a></p>
+<p>GPT Box安装包下载：<br><a href="https://github.com/lollipopkit/flutter_gpt_box/releases">Github发行版</a></p>
 <h3 id="进入应用"><a href="#进入应用" class="headerlink" title="进入应用"></a>进入应用</h3><p>进去长这酱紫<br><img src="/images/gptbox/1.webp" alt="首页"></p>
 <h3 id="之后来到应用项"><a href="#之后来到应用项" class="headerlink" title="之后来到应用项"></a>之后来到应用项</h3><p>点击左上角的齿轮图标，来到应用页面，先登个录~<br><img src="/images/gptbox/2.webp" alt="应用页"></p>
 <h3 id="最后来到配置项"><a href="#最后来到配置项" class="headerlink" title="最后来到配置项"></a>最后来到配置项</h3><p>这里有两个需要更改的地方一个是<code>密钥</code>，一个是<code>URL</code>，密钥首先要自己去获取<br>密钥可以直接去<a href="https://github.com/chatanywhere/GPT_API_free">Github</a>白嫖即可，确保你有<code>github</code>账号能进行登录，获取到密钥之后就可以填上去啦！<br>最后就是更改接口，因为默认是openai官方接口，国内是无法访问的，所以要进行更改~</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://api.chatanywhere.tech/v1</span><br></pre></td></tr></table></figure>
-
 <p><img src="/images/gptbox/3.webp" alt="配置页"></p>
 <p>这里记得要更改模型，因为<code>gpt-4o</code>给免费用户只能使用可怜的3次，一般情况下切换<code>gpt-4o-mini</code>就可以满足生活中的大部分需求了（每天0点刷新，每天可以对话200次）</p>
 <p><img src="/images/gptbox/4.webp" alt="提示改模型页"></p>
