@@ -19,7 +19,7 @@ site_url: https://blog.ruyuan.icu
 display_url: https://blog.ruyuan.icu
 app_title: 如愿博客后台
 logo:
-  src: ./images/favicon.ico
+  src: ./images/logo.webp
 theme:
   colors:
     accent:
