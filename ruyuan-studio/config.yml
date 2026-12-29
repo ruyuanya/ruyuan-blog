@@ -1,0 +1,279 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@5.26.2/schema/sveltia-cms.json
+backend:
+  name: github
+  repo: ruyuanya/ruyuan_blog
+  branch: main
+  commit_messages:
+    create: "新增{{collection}}：{{slug}}"
+    update: "更新{{collection}}：{{slug}}"
+    delete: "删除{{collection}}：{{slug}}"
+    uploadMedia: "上传媒体：{{path}}"
+
+publish_mode: simple
+media_folder: source/images
+public_folder: /images
+media_libraries:
+  all:
+    slugify_filename: true
+    filename_template: "{{year}}{{month}}{{day}}-{{uuid_short}}"
+site_url: https://blog.ruyuan.icu
+display_url: https://blog.ruyuan.icu
+app_title: 如愿博客后台
+logo:
+  src: ./logo.svg
+theme:
+  colors:
+    accent:
+      light: "#345fd8"
+      dark: "#90b0ff"
+    neutral: "#64748b"
+    background:
+      light: "#f4f7fc"
+      dark: "#101522"
+  fonts:
+    body: 'system-ui, "PingFang SC", "Microsoft YaHei", sans-serif'
+    heading: 'system-ui, "PingFang SC", "Microsoft YaHei", sans-serif'
+    monospace: 'ui-monospace, "SFMono-Regular", Consolas, monospace'
+  border_radius: 8
+output:
+  unset_optional_fields: true
+slug:
+  timezone: local
+
+collections:
+  - name: posts
+    label: 文章
+    icon: article
+    folder: source/_posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug:
+      template: "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}{{second}}"
+      editable: ["create"]
+      hint: 默认按文章日期和时间命名。也可改为英文短名，如 spring-notes，不用填 .md。
+      pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "请用小写英文字母或数字，单词间用一个短横线连接。"]
+    summary: "{{title}} · {{date | date('YYYY-MM-DD')}}"
+    sortable_fields:
+      - field: date
+        default_sort: desc
+      - title
+    editor:
+      preview: true
+    fields:
+      - name: title
+        label: 标题
+        widget: string
+        required: true
+        hint: 可直接写中文，标题不参与文件命名。
+      - name: date
+        label: 发布日期
+        widget: datetime
+        format: YYYY-MM-DD HH:mm:ss
+        default: "{{now}}"
+        step: 1
+        hint: 按本机时间填写，保存为 YYYY-MM-DD HH:mm:ss。
+      - name: body
+        label: 正文
+        widget: markdown
+        editor_components: [image, code-block, note, tabs, folding, btn, btns, cell, link, label, tip, checkbox, anzhiyu-raw]
+        sanitize_preview: true
+        hint: 左侧源码模式查看原标签，右侧预览 pane 查看卡片。可在「插入」菜单快捷插入 note、tabs、folding、btn、link、label、tip、checkbox 等标签；选中文字会填入内容。其他标签请选择源码组件核对原文。
+      - name: tags
+        label: 标签
+        widget: list
+        required: false
+        hint: 每项填写一个标签。
+        field:
+          name: tag
+          label: 标签名
+          widget: string
+      - name: categories
+        label: 分类
+        widget: list
+        required: false
+        hint: 每项填写一个分类，保留原有顺序。
+        field:
+          name: category
+          label: 分类名
+          widget: string
+      - name: cover
+        label: 封面图链接
+        widget: string
+        required: false
+        hint: 粘贴图床图片的完整网址，无需上传到仓库。
+      - name: description
+        label: 摘要
+        widget: text
+        required: false
+        hint: 用一两句话介绍文章内容。
+      - name: abbrlink
+        label: 短链标识
+        widget: string
+        required: false
+        hint: 不要随意修改已有文章的标识，否则原有链接可能失效。
+      - name: sticky
+        label: 置顶权重
+        widget: number
+        required: false
+        hint: 不需要置顶时保持未设置。
+      - name: swiper_index
+        label: 首页轮播序号
+        widget: number
+        required: false
+        hint: 仅需加入轮播时填写。
+      - name: main_color
+        label: 主题色
+        widget: string
+        required: false
+        hint: "按主题的颜色格式填写，如 #345fd8。"
+      - name: toc
+        label: 显示目录
+        widget: boolean
+        required: false
+        hint: 未设置时沿用站点默认行为。
+      - name: comments
+        label: 开启评论
+        widget: boolean
+        required: false
+        hint: 未设置时沿用站点默认行为。
+      - name: permalink
+        label: 自定义永久链接（高级）
+        widget: string
+        required: false
+        hint: 仅需覆盖站点链接规则时填写。
+      - name: layout
+        label: 布局（高级）
+        widget: string
+        required: false
+        hint: 仅需指定主题布局时填写。
+
+  - name: essay
+    label: 即刻
+    icon: chat_bubble
+    files:
+      - name: essay
+        label: 即刻页面
+        file: source/_data/essay.yml
+        format: yaml
+        fields:
+          - name: pages
+            label: 页面设置与动态
+            widget: list
+            root: true
+            min: 1
+            max: 1
+            allow_remove: false
+            hint: 只保留这一个页面。发布即刻请在下方的动态列表中添加。
+            fields:
+              - name: title
+                label: 页面标题
+                widget: string
+              - name: subTitle
+                label: 副标题
+                widget: string
+              - name: limit
+                label: 显示条数
+                widget: number
+              - name: home_essay
+                label: 首页显示即刻
+                widget: boolean
+              - name: top_background
+                label: 顶部背景
+                widget: string
+                hint: 填写图片链接或站内路径。
+              - name: essay_list
+                label: 动态列表
+                label_singular: 即刻
+                widget: list
+                collapsed: auto
+                summary: "{{fields.date}} · {{fields.content | truncate(36)}}"
+                fields:
+                  - name: content
+                    label: 内容
+                    widget: text
+                  - name: date
+                    label: 日期
+                    widget: string
+                    hint: 请用 YYYY/MM/DD 格式，例如 2026/01/08。
+                    pattern: ["^[0-9]{4}/(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])$", "请按 YYYY/MM/DD 填写，月和日各两位。"]
+                  - name: image
+                    label: 图片链接
+                    widget: list
+                    required: false
+                    hint: 每项粘贴一个图片网址。
+                    field:
+                      name: url
+                      label: 图片网址
+                      widget: string
+                  - name: video
+                    label: 视频链接
+                    widget: list
+                    required: false
+                    hint: 每项粘贴一个视频网址。
+                    field:
+                      name: url
+                      label: 视频网址
+                      widget: string
+
+  - name: links
+    label: 友链
+    icon: link
+    files:
+      - name: links
+        label: 友链页面
+        file: source/_data/link.yml
+        format: yaml
+        fields:
+          - name: groups
+            label: 友链分组
+            label_singular: 分组
+            widget: list
+            root: true
+            collapsed: auto
+            summary: "{{fields.class_name}}"
+            hint: 每个分组独立设置样式和站点列表。
+            fields:
+              - name: class_name
+                label: 分组名称
+                widget: string
+              - name: flink_style
+                label: 友链样式
+                widget: string
+                hint: 请沿用主题支持的样式名。
+              - name: hundredSuffix
+                label: 启用分组后缀（hundredSuffix）
+                hint: 不确定主题如何处理时，保留原值。
+                widget: boolean
+              - name: link_list
+                label: 站点列表
+                label_singular: 站点
+                widget: list
+                collapsed: auto
+                summary: "{{fields.name}} · {{fields.link}}"
+                fields:
+                  - name: name
+                    label: 站点名称
+                    widget: string
+                  - name: link
+                    label: 网站链接
+                    widget: string
+                    hint: 填写包含协议的完整网址。
+                  - name: avatar
+                    label: 头像链接
+                    widget: string
+                  - name: descr
+                    label: 一句话介绍
+                    widget: string
+                  - name: siteshot
+                    label: 站点截图链接
+                    widget: string
+                    required: false
+                  - name: color
+                    label: 卡片颜色
+                    widget: string
+                    required: false
+                  - name: tag
+                    label: 角标文字
+                    widget: string
+                    required: false
