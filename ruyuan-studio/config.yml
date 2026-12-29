@@ -4,11 +4,10 @@ backend:
   repo: ruyuanya/ruyuan_blog
   branch: main
   commit_messages:
-    create: "新增{{collection}}：{{slug}}"
-    update: "更新{{collection}}：{{slug}}"
-    delete: "删除{{collection}}：{{slug}}"
-    uploadMedia: "上传媒体：{{path}}"
-
+    create: 新增{{collection}}：{{slug}}
+    update: 更新{{collection}}：{{slug}}
+    delete: 删除{{collection}}：{{slug}}
+    uploadMedia: 上传媒体：{{path}}
 publish_mode: simple
 media_folder: source/images
 public_folder: /images
@@ -20,7 +19,7 @@ site_url: https://blog.ruyuan.icu
 display_url: https://blog.ruyuan.icu
 app_title: 如愿博客后台
 logo:
-  src: ./logo.svg
+  src: ./images/favicon.ico
 theme:
   colors:
     accent:
@@ -31,15 +30,14 @@ theme:
       light: "#f4f7fc"
       dark: "#101522"
   fonts:
-    body: 'system-ui, "PingFang SC", "Microsoft YaHei", sans-serif'
-    heading: 'system-ui, "PingFang SC", "Microsoft YaHei", sans-serif'
-    monospace: 'ui-monospace, "SFMono-Regular", Consolas, monospace'
+    body: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif
+    heading: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif
+    monospace: ui-monospace, "SFMono-Regular", Consolas, monospace
   border_radius: 8
 output:
   unset_optional_fields: true
 slug:
   timezone: local
-
 collections:
   - name: posts
     label: 文章
@@ -50,9 +48,12 @@ collections:
     format: frontmatter
     slug:
       template: "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}{{second}}"
-      editable: ["create"]
+      editable:
+        - create
       hint: 默认按文章日期和时间命名。也可改为英文短名，如 spring-notes，不用填 .md。
-      pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "请用小写英文字母或数字，单词间用一个短横线连接。"]
+      pattern:
+        - ^[a-z0-9]+(-[a-z0-9]+)*$
+        - 请用小写英文字母或数字，单词间用一个短横线连接。
     summary: "{{title}} · {{date | date('YYYY-MM-DD')}}"
     sortable_fields:
       - field: date
@@ -76,7 +77,20 @@ collections:
       - name: body
         label: 正文
         widget: markdown
-        editor_components: [image, code-block, note, tabs, folding, btn, btns, cell, link, label, tip, checkbox, anzhiyu-raw]
+        editor_components:
+          - image
+          - code-block
+          - note
+          - tabs
+          - folding
+          - btn
+          - btns
+          - cell
+          - link
+          - label
+          - tip
+          - checkbox
+          - anzhiyu-raw
         sanitize_preview: true
         hint: 左侧源码模式查看原标签，右侧预览 pane 查看卡片。可在「插入」菜单快捷插入 note、tabs、folding、btn、link、label、tip、checkbox 等标签；选中文字会填入内容。其他标签请选择源码组件核对原文。
       - name: tags
@@ -147,7 +161,6 @@ collections:
         widget: string
         required: false
         hint: 仅需指定主题布局时填写。
-
   - name: essay
     label: 即刻
     icon: chat_bubble
@@ -196,7 +209,9 @@ collections:
                     label: 日期
                     widget: string
                     hint: 请用 YYYY/MM/DD 格式，例如 2026/01/08。
-                    pattern: ["^[0-9]{4}/(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])$", "请按 YYYY/MM/DD 填写，月和日各两位。"]
+                    pattern:
+                      - ^[0-9]{4}/(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])$
+                      - 请按 YYYY/MM/DD 填写，月和日各两位。
                   - name: image
                     label: 图片链接
                     widget: list
@@ -215,7 +230,6 @@ collections:
                       name: url
                       label: 视频网址
                       widget: string
-
   - name: links
     label: 友链
     icon: link
