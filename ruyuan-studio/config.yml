@@ -1,13 +1,16 @@
 # yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@5.26.2/schema/sveltia-cms.json
 backend:
   name: github
+  # 部署登录中转后，替换为 Vercel 正式域名（保留 https://，不加 /auth）。
+  base_url: https://githubauth.070213.xyz
   repo: ruyuanya/ruyuan_blog
   branch: main
   commit_messages:
-    create: 新增{{collection}}：{{slug}}
-    update: 更新{{collection}}：{{slug}}
-    delete: 删除{{collection}}：{{slug}}
-    uploadMedia: 上传媒体：{{path}}
+    create: "新增{{collection}}：{{slug}}"
+    update: "更新{{collection}}：{{slug}}"
+    delete: "删除{{collection}}：{{slug}}"
+    uploadMedia: "上传媒体：{{path}}"
+
 publish_mode: simple
 media_folder: source/images
 public_folder: /images
@@ -19,7 +22,7 @@ site_url: https://blog.ruyuan.icu
 display_url: https://blog.ruyuan.icu
 app_title: 如愿博客后台
 logo:
-  src: ./images/logo.webp
+  src: /ruyuan-studio/logo.svg
 theme:
   colors:
     accent:
@@ -30,14 +33,15 @@ theme:
       light: "#f4f7fc"
       dark: "#101522"
   fonts:
-    body: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif
-    heading: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif
-    monospace: ui-monospace, "SFMono-Regular", Consolas, monospace
+    body: 'system-ui, "PingFang SC", "Microsoft YaHei", sans-serif'
+    heading: 'system-ui, "PingFang SC", "Microsoft YaHei", sans-serif'
+    monospace: 'ui-monospace, "SFMono-Regular", Consolas, monospace'
   border_radius: 8
 output:
   unset_optional_fields: true
 slug:
   timezone: local
+
 collections:
   - name: posts
     label: 文章
@@ -48,12 +52,9 @@ collections:
     format: frontmatter
     slug:
       template: "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}{{second}}"
-      editable:
-        - create
+      editable: ["create"]
       hint: 默认按文章日期和时间命名。也可改为英文短名，如 spring-notes，不用填 .md。
-      pattern:
-        - ^[a-z0-9]+(-[a-z0-9]+)*$
-        - 请用小写英文字母或数字，单词间用一个短横线连接。
+      pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "请用小写英文字母或数字，单词间用一个短横线连接。"]
     summary: "{{title}} · {{date | date('YYYY-MM-DD')}}"
     sortable_fields:
       - field: date
@@ -77,20 +78,7 @@ collections:
       - name: body
         label: 正文
         widget: markdown
-        editor_components:
-          - image
-          - code-block
-          - note
-          - tabs
-          - folding
-          - btn
-          - btns
-          - cell
-          - link
-          - label
-          - tip
-          - checkbox
-          - anzhiyu-raw
+        editor_components: [image, code-block, note, tabs, folding, btn, btns, cell, link, label, tip, checkbox, anzhiyu-raw]
         sanitize_preview: true
         hint: 左侧源码模式查看原标签，右侧预览 pane 查看卡片。可在「插入」菜单快捷插入 note、tabs、folding、btn、link、label、tip、checkbox 等标签；选中文字会填入内容。其他标签请选择源码组件核对原文。
       - name: tags
@@ -161,6 +149,7 @@ collections:
         widget: string
         required: false
         hint: 仅需指定主题布局时填写。
+
   - name: essay
     label: 即刻
     icon: chat_bubble
@@ -209,9 +198,7 @@ collections:
                     label: 日期
                     widget: string
                     hint: 请用 YYYY/MM/DD 格式，例如 2026/01/08。
-                    pattern:
-                      - ^[0-9]{4}/(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])$
-                      - 请按 YYYY/MM/DD 填写，月和日各两位。
+                    pattern: ["^[0-9]{4}/(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])$", "请按 YYYY/MM/DD 填写，月和日各两位。"]
                   - name: image
                     label: 图片链接
                     widget: list
@@ -230,6 +217,7 @@ collections:
                       name: url
                       label: 视频网址
                       widget: string
+
   - name: links
     label: 友链
     icon: link
@@ -287,6 +275,212 @@ collections:
                     label: 卡片颜色
                     widget: string
                     required: false
+                  - name: tag
+                    label: 角标文字
+                    widget: string
+                    required: false
+
+  - name: about
+    label: 关于页
+    icon: info
+    files:
+      - name: about
+        label: 关于页面
+        file: source/about/index.md
+        format: frontmatter
+        fields:
+          - name: title
+            label: 标题
+            widget: string
+            required: true
+          - name: date
+            label: 日期
+            widget: datetime
+            format: YYYY-MM-DD HH:mm:ss
+            required: false
+            hint: 按本机时间填写，保存为 YYYY-MM-DD HH:mm:ss。
+          - name: aside
+            label: 显示侧边栏卡片
+            widget: boolean
+            default: false
+            required: false
+          - name: top_img
+            label: 显示顶部图
+            widget: boolean
+            default: false
+            required: false
+          - name: background
+            label: 背景色
+            widget: string
+            default: "#f8f9fe"
+            required: false
+            hint: 填写颜色值，如 #f8f9fe。
+          - name: comments
+            label: 开启评论
+            widget: boolean
+            default: false
+            required: false
+          - name: type
+            label: 页面类型
+            widget: string
+            default: about
+            required: false
+            hint: 保持 about 即可。
+          - name: body
+            label: 正文
+            widget: markdown
+            required: false
+            hint: 支持 HTML 块，请勿改动原有标签；左侧源码模式查看原文。
+
+  - name: album
+    label: 相册
+    icon: photo
+    files:
+      - name: album
+        label: 相册页面
+        file: source/_data/album.yml
+        format: yaml
+        fields:
+          - name: albums
+            label: 相册列表
+            label_singular: 相册
+            widget: list
+            root: true
+            collapsed: auto
+            summary: "{{fields.class_name}}"
+            hint: 每个相册独立设置封面、样式和照片列表。
+            fields:
+              - name: class_name
+                label: 相册名称
+                widget: string
+                required: true
+              - name: path_name
+                label: 相册路径
+                widget: string
+                required: false
+                hint: 以 / 开头的路径，如 /wallpaper。
+              - name: type
+                label: 相册类型
+                widget: number
+                required: false
+                hint: 填写 1 或 2。
+              - name: description
+                label: 相册描述
+                widget: text
+                required: false
+              - name: cover
+                label: 封面图链接
+                widget: string
+                required: false
+                hint: 粘贴图床图片的完整网址。
+              - name: top_background
+                label: 顶部背景
+                widget: string
+                required: false
+                hint: 填写图片链接或站内路径。
+              - name: rowHeight
+                label: 行高
+                widget: number
+                required: false
+              - name: limit
+                label: 显示数量
+                widget: number
+                required: false
+              - name: lazyload
+                label: 启用懒加载
+                widget: boolean
+                required: false
+              - name: btnLazyload
+                label: 按钮懒加载
+                widget: boolean
+                required: false
+              - name: url
+                label: 显示网址
+                widget: boolean
+                required: false
+              - name: top_link
+                label: 顶部链接
+                widget: string
+                required: false
+              - name: top_btn_text
+                label: 顶部按钮文字
+                widget: string
+                required: false
+              - name: album_list
+                label: 照片列表
+                label_singular: 照片
+                widget: list
+                required: false
+                collapsed: auto
+                summary: "{{fields.date}} · {{fields.content | truncate(24)}}"
+                fields:
+                  - name: date
+                    label: 日期
+                    widget: string
+                    hint: 请用 YYYY-MM-DD 格式，例如 2025-01-18。
+                  - name: content
+                    label: 内容
+                    widget: text
+                  - name: address
+                    label: 地点
+                    widget: string
+                    required: false
+                  - name: from
+                    label: 来源
+                    widget: string
+                    required: false
+                  - name: image
+                    label: 图片链接
+                    widget: list
+                    required: false
+                    hint: 每项粘贴一个图片网址。
+                    field:
+                      name: url
+                      label: 图片网址
+                      widget: string
+
+  - name: tools
+    label: 小工具
+    icon: build
+    files:
+      - name: tools
+        label: 小工具页面
+        file: source/_data/tools.yml
+        format: yaml
+        fields:
+          - name: tools
+            label: 工具分组
+            label_singular: 分组
+            widget: list
+            root: true
+            collapsed: auto
+            summary: "{{fields.class_name}}"
+            hint: 每个分组独立设置分组名称和工具列表。
+            fields:
+              - name: class_name
+                label: 分组名称
+                widget: string
+              - name: tool_list
+                label: 工具列表
+                label_singular: 工具
+                widget: list
+                collapsed: auto
+                summary: "{{fields.name}} · {{fields.link}}"
+                fields:
+                  - name: name
+                    label: 工具名称
+                    widget: string
+                  - name: link
+                    label: 工具链接
+                    widget: string
+                    hint: 填写包含协议的完整网址。
+                  - name: avatar
+                    label: 图标链接
+                    widget: string
+                    required: false
+                  - name: descr
+                    label: 一句话介绍
+                    widget: string
                   - name: tag
                     label: 角标文字
                     widget: string
